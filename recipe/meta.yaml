@@ -1,5 +1,5 @@
 {% set name = "josepy" %}
-{% set version = "2.2.0" %}
+{% set version = "2.4.0" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/josepy-{{ version }}.tar.gz
-  sha256: 74c033151337c854f83efe5305a291686cef723b4b970c43cfe7270cf4a677a9
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/josepy-{{ version }}.tar.gz
+  sha256: 8fdd9b9303102adfdf08335f2ef0eab830de6adaa3a9a8ef2e06461bf56ae93b
 
 build:
   number: 0
